@@ -46,7 +46,7 @@ This list *should* be kept up to date with the code in `master` (`armingDisableF
 
 
 <table>
-<tr><th rowspan="2">Name</th><th rowspan="2">Description</th><th colspan="3">Beep code</th><th rowspan="2">Required Actions</th></tr>
+<tr><th rowspan="2">Name</th><th rowspan="2">Description</th><th colspan="4">Beep code</th><th rowspan="2">Required Actions</th></tr>
 <tr><th>3.2</th><th>3.3</th><th>3.4/3.5</th><th>4.0+</th></tr>
 <tr><td><code>NOGYRO</code></td><td>A gyro was not detected</td><td>1</td><td>1</td><td>1</td><td>1</td><td>You may have a hardware failure, if a previous firmware version works then it may be a firmware issue.</td></tr>
 <tr><td><code>FAILSAFE</code></td><td>Failsafe is active</td><td>2</td><td>2</td><td>2</td><td>2</td><td>Rectify the failure condition and try again.</td></tr>
@@ -64,7 +64,7 @@ This list *should* be kept up to date with the code in `master` (`armingDisableF
 <tr><td><code>CMS</code></td><td>CMS (config menu) is Active - over OSD or other display</td><td>13</td><td>14</td><td>14</td><td>14</td><td>Exit the CMS (or OSD menu).</td></tr>
 <tr><td><code>OSD</code></td><td>OSD menu is active</td><td>14</td><td>15</td><td>15</td><td></td><td>Exit OSD menu.</td></tr>
 <tr><td><code>BST</code></td><td>A Black Sheep Telemetry device (TBS Core Pro for example) disarmed and is preventing arming</td><td>15</td><td>16</td><td>16</td><td>15</td><td>Refer to the manual for your hardware.</td></tr>
-<tr><td><code>MSP</code> </td><td>MSP connection is active, probably via Betaflight Configurator</td><td>16</td><td>17</td><td>17</td><td>17</td>16<td>Terminate the Betaflight Configurator connection (disconnect).</td></tr>
+<tr><td><code>MSP</code> </td><td>MSP connection is active, probably via Betaflight Configurator</td><td>16</td><td>17</td><td>17</td><td>16</td><td>Terminate the Betaflight Configurator connection (disconnect).</td></tr>
 <tr><td><code>PARALYZE</code></td><td>Paralyze mode has been activated</td><td></td><td></td><td>18</td><td>17</td><td>Power cycle/reset FC board.</td></tr>
 <tr><td><code>GPS</code></td><td>GPS rescue mode is configured but required number of satellites has not been fixed</td><td></td><td></td><td>19</td><td>18</td><td>Wait for GPS fix or disable GPS rescue mode.</td></tr>
 <tr><td><code>ARM SWITCH</code></td><td>Arm switch is in an unsafe position</td><td>17</td><td>18</td><td>20</td><td>19</td><td>Toggle the arm switch to arm.</td></tr>
