@@ -1,1 +1,1 @@
-Welcome to the betaflight wiki!
+Wiki home
