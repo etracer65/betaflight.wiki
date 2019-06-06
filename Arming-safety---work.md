@@ -46,7 +46,7 @@ This list *should* be kept up to date with the code in `master` (`armingDisableF
 
 
 <table>
-<tr><th rowspan="2">Name</th><th rowspan="2">Description</th><th colspan="4">Beep code</th><th rowspan="2">Required Actions</th></tr>
+<tr><th rowspan="2">Name</th><th rowspan="2">Description</th><th colspan="5">Beep code</th><th rowspan="2">Required Actions</th></tr>
 <tr><th>3.2</th><th>3.3</th><th>3.4/3.5</th><th>4.0</th><th>4.1+</th></tr>
 <tr><td><code>NOGYRO</code></td><td>A gyro was not detected</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>You may have a hardware failure, if a previous firmware version works then it may be a firmware issue.</td></tr>
 <tr><td><code>FAILSAFE</code></td><td>Failsafe is active</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>Rectify the failure condition and try again.</td></tr>
@@ -69,7 +69,7 @@ This list *should* be kept up to date with the code in `master` (`armingDisableF
 <tr><td><code>GPS</code></td><td>GPS rescue mode is configured but required number of satellites has not been fixed</td><td></td><td></td><td>19</td><td>18</td><td>18</td><td>Wait for GPS fix or disable GPS rescue mode.</td></tr>
 <tr><td><code>RESCUE_SW</code></td><td>GPS Rescue switch is in an unsafe position</td><td></td><td></td><td></td><td>19</td><td>19</td><td>Turn off the GPS Rescue switch to arm.</td></tr>
 <tr><td><code>RPMFILTER</code><sup>(2)</sup></td><td>Motor RPM-based filtering is not functioning</td><td></td><td></td><td></td><td>20</td><td>20</td><td>One or more ESC's are not supplying valid RPM telemetry.</td></tr>
-<tr><td><code>REBOOT_REQD</code></td><td>Reboot required</td><td>17</td><td>18</td><td>20</td><td>21</td><td>21</td><td>Reboot the flight controller for settings changes to take effect.</td></tr>
+<tr><td><code>REBOOT_REQD</code></td><td>Reboot required</td><td></td><td></td><td></td><td></td><td>21</td><td>Reboot the flight controller for settings changes to take effect.</td></tr>
 <tr><td><code>ARMSWITCH</code></td><td>Arm switch is in an unsafe position</td><td>17</td><td>18</td><td>20</td><td>21</td><td>22</td><td>Toggle the arm switch to arm.</td></tr></table>
 (1) This may appear on the Betaflight OSD during flight, take it as a sign that your radio system is either faulty or you are flying at the edge of your range. Treat it the same you would an "RSSI critically low" warning.
 
