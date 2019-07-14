@@ -277,7 +277,7 @@ Please add additional verified configurations here.
 
 | Target | Notes |
 | --- | --- |
-|MAMBAF722|Requires DSHOT burst and only 2 motors will spin with if disabled|
+|MAMBAF722|Requires DSHOT burst and only 2 motors will spin with it OFF|
 
 ### References
 
