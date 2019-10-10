@@ -70,7 +70,10 @@ This list *should* be kept up to date with the code in `master` (`armingDisableF
 <tr><td><code>RESCUE_SW</code></td><td>GPS Rescue switch is in an unsafe position</td><td></td><td></td><td></td><td>19</td><td>19</td><td>Turn off the GPS Rescue switch to arm.</td></tr>
 <tr><td><code>RPMFILTER</code><sup>(2)</sup></td><td>Motor RPM-based filtering is not functioning</td><td></td><td></td><td></td><td>20</td><td>20</td><td>One or more ESC's are not supplying valid RPM telemetry.</td></tr>
 <tr><td><code>REBOOT_REQD</code></td><td>Reboot required</td><td></td><td></td><td></td><td></td><td>21</td><td>Reboot the flight controller for settings changes to take effect.</td></tr>
-<tr><td><code>ARMSWITCH</code></td><td>Arm switch is in an unsafe position</td><td>17</td><td>18</td><td>20</td><td>21</td><td>22</td><td>Toggle the arm switch to arm.</td></tr></table>
+<tr><td><code>DSHOT_BBANG</code></td><td>DSHOT Bitbang not working</td><td></td><td></td><td></td><td></td><td>23</td><td>(3)</td></tr>
+<tr><td><code>ARMSWITCH</code></td><td>Arm switch is in an unsafe position</td><td>17</td><td>18</td><td>20</td><td>21</td><td>24</td><td>Toggle the arm switch to arm.</td></tr></table>
 (1) This may appear on the Betaflight OSD during flight, take it as a sign that your radio system is either faulty or you are flying at the edge of your range. Treat it the same you would an "RSSI critically low" warning.
 
 (2) RPM-based filtering is enabled but one or more ESC's are not supplying valid DSHOT telemetry. Check that the ESC's are capable of and have the required firmware installed to support bidirectional DSHOT telemetry.
+
+(3) Bitbang DSHOT is not working properly and the motors can't be controlled. Likely caused by a timer conflict with other features enabled on the flight controller.
