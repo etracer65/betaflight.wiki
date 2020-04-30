@@ -67,13 +67,13 @@ This list *should* be kept up to date with the code in `master` (`armingDisableF
 <tr><td><code>BST</code></td><td>A Black Sheep Telemetry device (TBS Core Pro for example) disarmed and is preventing arming</td><td>15</td><td>16</td><td>16</td><td>15</td><td>16</td><td>16</td><td>Refer to the manual for your hardware.</td></tr>
 <tr><td><code>MSP</code> </td><td>MSP connection is active, probably via Betaflight Configurator</td><td>16</td><td>17</td><td>17</td><td>16</td><td>17</td><td>17</td><td>Terminate the Betaflight Configurator connection (disconnect).</td></tr>
 <tr><td><code>PARALYZE</code></td><td>Paralyze mode has been activated</td><td></td><td></td><td>18</td><td>17</td><td>18</td><td>18</td><td>Power cycle/reset FC board.</td></tr>
-<tr><td><code>GPS</code></td><td>GPS rescue mode is configured but required number of satellites has not been fixed</td><td></td><td></td><td>19</td><td>18</td><td>19</td><td>19</td><td>Wait for GPS fix or disable GPS rescue mode.</td></tr>
+<tr><td><code>GPS</code></td><td>GPS rescue mode is configured but required number of satellites has not been fixed</td><td></td><td></td><td>19</td><td>18</td><td>19</td><td>19</td><td>Wait for GPS fix, enable arming without GPS fix, or disable GPS rescue mode.</td></tr>
 <tr><td><code>RESCUE_SW</code></td><td>GPS Rescue switch is in an unsafe position</td><td></td><td></td><td></td><td>19</td><td>20</td><td>20</td><td>Turn off the GPS Rescue switch to arm.</td></tr>
 <tr><td><code>RPMFILTER</code><sup>(2)</sup></td><td>Motor RPM-based filtering is not functioning</td><td></td><td></td><td></td><td>21</td><td>21</td><td>21</td><td>One or more ESC's are not supplying valid RPM telemetry.</td></tr>
 <tr><td><code>REBOOT_REQD</code></td><td>Reboot required</td><td></td><td></td><td></td><td></td><td>22</td><td>22</td><td>Reboot the flight controller for settings changes to take effect.</td></tr>
 <tr><td><code>DSHOT_BBANG</code></td><td>DSHOT Bitbang is not working</td><td></td><td></td><td></td><td></td><td>23</td><td>23</td><td>(3)</td></tr>
-<tr><td><code>ACC_CALIB</code></td><td>Accelerometer calibration required</td><td></td><td></td><td></td><td></td><td></td><td>24</td><td>Calibrate the accelerometer or disable features that use it</td></tr>
-<tr><td><code>ARMSWITCH</code></td><td>Arm switch is in an unsafe position</td><td>17</td><td>18</td><td>20</td><td>21</td><td>24</td><td>25</td><td>Toggle the arm switch to arm.</td></tr></table>
+<tr><td><code>NO_ACC_CAL</code></td><td>Accelerometer calibration required</td><td></td><td></td><td></td><td></td><td></td><td>24</td><td>Calibrate the accelerometer or disable features that use it</td></tr>
+<tr><td><code>MOTOR_PROTO</code></td><td>ESC/Motor Protocol not configured</td><td></td><td></td><td></td><td></td><td></td><td>25</td><td>Select the ESC/Motor protocol to use on the Configuration tab.</td></tr><tr><td><code>ARMSWITCH</code></td><td>Arm switch is in an unsafe position</td><td>17</td><td>18</td><td>20</td><td>21</td><td>24</td><td>26</td><td>Toggle the arm switch to arm.</td></tr></table>
 
 (1) This may appear on the Betaflight OSD during flight, take it as a sign that your radio system is either faulty or you are flying at the edge of your range. Treat it the same you would an "RSSI critically low" warning.
 
